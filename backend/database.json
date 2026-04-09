@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "steam_10",
+    "title": "Counter-Strike",
+    "type": "game",
+    "collection": "Counter Strike",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_20",
+    "title": "Team Fortress Classic",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/20/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_30",
+    "title": "Day of Defeat",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/30/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_40",
+    "title": "Deathmatch Classic",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_50",
+    "title": "Half-Life: Opposing Force",
+    "type": "game",
+    "collection": "Half-Life",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/50/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_60",
+    "title": "Ricochet",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/60/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_70",
+    "title": "Half-Life",
+    "type": "game",
+    "collection": "Half-Life",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/70/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_80",
+    "title": "Counter-Strike: Condition Zero",
+    "type": "game",
+    "collection": "Counter Strike",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/80/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_100",
+    "title": "Counter-Strike: Condition Zero Deleted Scenes",
+    "type": "game",
+    "collection": "Counter Strike",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/100/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_130",
+    "title": "Half-Life: Blue Shift",
+    "type": "game",
+    "collection": "Half-Life",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/130/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_220",
+    "title": "Half-Life 2",
+    "type": "game",
+    "collection": "Half-Life",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_240",
+    "title": "Counter-Strike: Source",
+    "type": "game",
+    "collection": "Counter Strike",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/240/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_280",
+    "title": "Half-Life: Source",
+    "type": "game",
+    "collection": "Half-Life",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/280/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_300",
+    "title": "Day of Defeat: Source",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/300/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_320",
+    "title": "Half-Life 2: Deathmatch",
+    "type": "game",
+    "collection": "Half-Life",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/320/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_360",
+    "title": "Half-Life Deathmatch: Source",
+    "type": "game",
+    "collection": "Half-Life",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_400",
+    "title": "Portal",
+    "type": "game",
+    "collection": "Portal",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "steam_500",
+    "title": "Left 4 Dead",
+    "type": "game",
+    "collection": "Left4Dead",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/500/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_550",
+    "title": "Left 4 Dead 2",
+    "type": "game",
+    "collection": "Left4Dead",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_620",
+    "title": "Portal 2",
+    "type": "game",
+    "collection": "Portal",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "steam_730",
+    "title": "Counter-Strike 2",
+    "type": "game",
+    "collection": "Counter Strike",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_2990",
+    "title": "FlatOut 2",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2990/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_4500",
+    "title": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
+    "type": "game",
+    "collection": "S.T.A.L.K.E.R.",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4500/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "steam_7670",
+    "title": "BioShock",
+    "type": "game",
+    "collection": "Bioshock",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_8850",
+    "title": "BioShock 2",
+    "type": "game",
+    "collection": "Bioshock",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8850/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_8870",
+    "title": "BioShock Infinite",
+    "type": "game",
+    "collection": "Bioshock",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8870/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_11040",
+    "title": "Sherlock Holmes: Nemesis",
+    "type": "game",
+    "collection": "Sherlock Holmes",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/11040/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_11140",
+    "title": "Sherlock Holmes: The Awakened (2008)",
+    "type": "game",
+    "collection": "Sherlock Holmes",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/11140/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_11150",
+    "title": "Sherlock Holmes: The Secret of the Silver Earring",
+    "type": "game",
+    "collection": "Sherlock Holmes",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/11150/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_11180",
+    "title": "Sherlock Holmes: The Mystery of The Persian Carpet",
+    "type": "game",
+    "collection": "Sherlock Holmes",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/11180/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_11190",
+    "title": "Sherlock Holmes versus Jack the Ripper",
+    "type": "game",
+    "collection": "Sherlock Holmes",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/11190/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_13500",
+    "title": "Prince of Persia: Warrior Within",
+    "type": "game",
+    "collection": "Prince of Persia",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/13500/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_13520",
+    "title": "Far Cry",
+    "type": "game",
+    "collection": "Far Cry",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/13520/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_13530",
+    "title": "Prince of Persia: The Two Thrones",
+    "type": "game",
+    "collection": "Prince of Persia",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/13530/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_13600",
+    "title": "Prince of Persia: The Sands of Time",
+    "type": "game",
+    "collection": "Prince of Persia",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/13600/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_16450",
+    "title": "F.E.A.R. 2: Project Origin",
+    "type": "game",
+    "collection": "F.E.A.R.",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/16450/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_17410",
+    "title": "Mirror's Edge",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/17410/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_19900",
+    "title": "Far Cry 2",
+    "type": "game",
+    "collection": "Far Cry",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/19900/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_19980",
+    "title": "Prince of Persia",
+    "type": "game",
+    "collection": "Prince of Persia",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/19980/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_20510",
+    "title": "S.T.A.L.K.E.R.: Clear Sky",
+    "type": "game",
+    "collection": "S.T.A.L.K.E.R.",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/20510/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "steam_20900",
+    "title": "The Witcher: Enhanced Edition",
+    "type": "game",
+    "collection": "The Witcher",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/20900/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "steam_20920",
+    "title": "The Witcher 2: Assassins of Kings Enhanced Edition",
+    "type": "game",
+    "collection": "The Witcher",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/20920/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_21090",
+    "title": "F.E.A.R.",
+    "type": "game",
+    "collection": "F.E.A.R.",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21090/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_21100",
+    "title": "F.E.A.R. 3",
+    "type": "game",
+    "collection": "F.E.A.R.",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21100/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_21110",
+    "title": "F.E.A.R.: Extraction Point",
+    "type": "game",
+    "collection": "F.E.A.R.",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21110/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_21120",
+    "title": "F.E.A.R.: Perseus Mandate",
+    "type": "game",
+    "collection": "F.E.A.R.",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21120/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_33230",
+    "title": "Assassin's Creed II",
+    "type": "game",
+    "collection": "Assasins Creed",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/33230/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_33320",
+    "title": "Prince of Persia: The Forgotten Sands",
+    "type": "game",
+    "collection": "Prince of Persia",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/33320/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_35140",
+    "title": "Batman: Arkham Asylum GOTY Edition",
+    "type": "game",
+    "collection": "Batman",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/35140/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_40700",
+    "title": "Machinarium",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40700/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_40990",
+    "title": "Mafia",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40990/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_41700",
+    "title": "S.T.A.L.K.E.R.: Call of Pripyat",
+    "type": "game",
+    "collection": "S.T.A.L.K.E.R.",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/41700/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "steam_42810",
+    "title": "For The Glory",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/42810/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_43110",
+    "title": "Metro 2033",
+    "type": "game",
+    "collection": "Metro",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/43110/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "steam_43160",
+    "title": "Metro: Last Light Complete Edition",
+    "type": "game",
+    "collection": "Metro",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/43160/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 3
+  },
+  {
+    "id": "steam_46500",
+    "title": "Syberia",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/46500/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_46510",
+    "title": "Syberia 2",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/46510/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_49520",
+    "title": "Borderlands 2",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/49520/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_67370",
+    "title": "The Darkness II",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/67370/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_105600",
+    "title": "Terraria",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_108710",
+    "title": "Alan Wake",
+    "type": "game",
+    "collection": "Remedy",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "steam_200260",
+    "title": "Batman: Arkham City GOTY",
+    "type": "game",
+    "collection": "Batman",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200260/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_202750",
+    "title": "Alan Wake's American Nightmare",
+    "type": "game",
+    "collection": "Remedy",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/202750/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "steam_204450",
+    "title": "Call of Juarez Gunslinger",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_205650",
+    "title": "The Testament of Sherlock Holmes",
+    "type": "game",
+    "collection": "Sherlock Holmes",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/205650/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_208650",
+    "title": "Batman™: Arkham Knight",
+    "type": "game",
+    "collection": "Batman",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/208650/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_209230",
+    "title": "Sherlock Holmes and The Hound of The Baskervilles",
+    "type": "game",
+    "collection": "Sherlock Holmes",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/209230/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_214340",
+    "title": "Deponia",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214340/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_217490",
+    "title": "Borderlands 2 RU",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/217490/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_218620",
+    "title": "PAYDAY 2",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/218620/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_219150",
+    "title": "Hotline Miami",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219150/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_220440",
+    "title": "DmC Devil May Cry",
+    "type": "game",
+    "collection": "Devil May Cry",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220440/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "steam_227300",
+    "title": "Euro Truck Simulator 2",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_235460",
+    "title": "METAL GEAR RISING: REVENGEANCE",
+    "type": "game",
+    "collection": "Metal Gear",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/235460/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "steam_238320",
+    "title": "Outlast",
+    "type": "game",
+    "collection": "Outlast",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238320/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 5
+  },
+  {
+    "id": "steam_242700",
+    "title": "Injustice: Gods Among Us Ultimate Edition",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242700/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_242760",
+    "title": "The Forest",
+    "type": "game",
+    "collection": "Forest",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242760/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "steam_252490",
+    "title": "Rust",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_264710",
+    "title": "Subnautica",
+    "type": "game",
+    "collection": "Subnautika",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_274170",
+    "title": "Hotline Miami 2: Wrong Number",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274170/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_286690",
+    "title": "Metro 2033 Redux",
+    "type": "game",
+    "collection": "Metro",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286690/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "steam_287390",
+    "title": "Metro: Last Light Redux",
+    "type": "game",
+    "collection": "Metro",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287390/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 5
+  },
+  {
+    "id": "steam_287700",
+    "title": "METAL GEAR SOLID V: THE PHANTOM PAIN",
+    "type": "game",
+    "collection": "Metal Gear",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287700/library_600x900.jpg",
+    "status": "В планах",
+    "rating": 0
+  },
+  {
+    "id": "steam_288160",
+    "title": "The Room",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/288160/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_289130",
+    "title": "ENDLESS™ Legend",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289130/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_292030",
+    "title": "The Witcher 3: Wild Hunt",
+    "type": "game",
+    "collection": "The Witcher",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_298110",
+    "title": "Far Cry 4",
+    "type": "game",
+    "collection": "Far Cry",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/298110/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_311340",
+    "title": "METAL GEAR SOLID V: GROUND ZEROES",
+    "type": "game",
+    "collection": "Metal Gear",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311340/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_312840",
+    "title": "Fahrenheit: Indigo Prophecy Remastered",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/312840/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_322330",
+    "title": "Don't Starve Together",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322330/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_323190",
+    "title": "Frostpunk",
+    "type": "game",
+    "collection": "Frostpunk",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_329050",
+    "title": "Devil May Cry 4 Special Edition",
+    "type": "game",
+    "collection": "Devil May Cry",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/329050/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "steam_339800",
+    "title": "HuniePop",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339800/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_341310",
+    "title": "Greyfox",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/341310/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_346110",
+    "title": "ARK: Survival Evolved",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/346110/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_357070",
+    "title": "UBERMOSH",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/357070/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_362890",
+    "title": "Black Mesa",
+    "type": "game",
+    "collection": "Half-Life",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/362890/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_379430",
+    "title": "Kingdom Come: Deliverance",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/379430/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_383180",
+    "title": "Dead Island Riptide Definitive Edition",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383180/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_383270",
+    "title": "Hue",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383270/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_391540",
+    "title": "Undertale",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391540/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_393380",
+    "title": "Squad",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/library_600x900.jpg",
+    "status": "В процесі",
+    "rating": 0
+  },
+  {
+    "id": "steam_396160",
+    "title": "Secret Of Magia",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/396160/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_399790",
+    "title": "Destiny Warriors",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/399790/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_406970",
+    "title": "The Uncertain: Last Quiet Day",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/406970/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_407230",
+    "title": "Legend of Mysteria",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/407230/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_407530",
+    "title": "ARK: Survival Of The Fittest",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/407530/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_409710",
+    "title": "BioShock Remastered",
+    "type": "game",
+    "collection": "Bioshock",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/409710/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "steam_409720",
+    "title": "BioShock 2 Remastered",
+    "type": "game",
+    "collection": "Bioshock",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/409720/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_412020",
+    "title": "Metro Exodus",
+    "type": "game",
+    "collection": "Metro",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/library_600x900.jpg",
+    "status": "В планах",
+    "rating": 0
+  },
+  {
+    "id": "steam_414340",
+    "title": "Hellblade: Senua's Sacrifice",
+    "type": "game",
+    "collection": "Hellblade",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/414340/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_414700",
+    "title": "Outlast 2",
+    "type": "game",
+    "collection": "Outlast",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/414700/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_424840",
+    "title": "Little Nightmares",
+    "type": "game",
+    "collection": "Little Nightmares",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/424840/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_425580",
+    "title": "The Room Two",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/425580/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_431960",
+    "title": "Wallpaper Engine",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_438480",
+    "title": "Rock 'N' Roll Defense",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438480/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_442070",
+    "title": "Drawful 2",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/442070/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_444940",
+    "title": "UBERMOSH:BLACK",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/444940/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_456750",
+    "title": "The Room Three",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/456750/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_460790",
+    "title": "Bayonetta",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/460790/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "steam_464920",
+    "title": "Surviving Mars",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/464920/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_474960",
+    "title": "Quantum Break",
+    "type": "game",
+    "collection": "Remedy",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/474960/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_489630",
+    "title": "Warhammer 40,000: Gladius - Relics of War",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/489630/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_489830",
+    "title": "The Elder Scrolls V: Skyrim Special Edition",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/489830/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_515570",
+    "title": "UBERMOSH Vol.3",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/515570/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_520720",
+    "title": "Dear Esther: Landmark Edition",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/520720/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_521890",
+    "title": "Hello Neighbor",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/521890/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_524220",
+    "title": "NieR:Automata™",
+    "type": "game",
+    "collection": "NieR",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/524220/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "steam_532210",
+    "title": "Life is Strange 2",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/532210/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_539720",
+    "title": "Razortron 2000",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/539720/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_541570",
+    "title": "Sally Face - Episode One",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/541570/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_546090",
+    "title": "Trip to Vinelands",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546090/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_557340",
+    "title": "My Friend Pedro",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/557340/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "steam_561770",
+    "title": "Just Ignore Them",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/561770/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_562360",
+    "title": "Planes, Bullets and Vodka",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/562360/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_582660",
+    "title": "Black Desert",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582660/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_586350",
+    "title": "UBERMOSH:WRAITH",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/586350/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_601150",
+    "title": "Devil May Cry 5",
+    "type": "game",
+    "collection": "Devil May Cry",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/601150/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "steam_613100",
+    "title": "House Flipper",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_617670",
+    "title": "Zup! S",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617670/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_622650",
+    "title": "Bendy and the Ink Machine",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/622650/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "steam_629520",
+    "title": "Soundpad",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629520/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_631510",
+    "title": "Devil May Cry HD Collection",
+    "type": "game",
+    "collection": "Devil May Cry",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/631510/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "steam_636150",
+    "title": "Cyberhunt",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/636150/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_640380",
+    "title": "UBERMOSH Vol.5",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/640380/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_675010",
+    "title": "MudRunner",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/675010/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_700580",
+    "title": "Rust - Staging Branch",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/700580/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_701470",
+    "title": "TTV2",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/701470/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_729460",
+    "title": "Distant Space 2",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/729460/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_739630",
+    "title": "Phasmophobia",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/library_600x900.jpg",
+    "status": "В процесі",
+    "rating": 0
+  },
+  {
+    "id": "steam_747350",
+    "title": "Hellblade: Senua's Sacrifice VR Edition",
+    "type": "game",
+    "collection": "Hellblade",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/747350/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_750130",
+    "title": "The Sinking City Remastered",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/750130/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_753990",
+    "title": "Psi Project: Legacy",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753990/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_774941",
+    "title": "Squad - Public Testing",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774941/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_814380",
+    "title": "Sekiro™: Shadows Die Twice",
+    "type": "game",
+    "collection": "Souls Like",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "steam_815370",
+    "title": "Green Hell",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/library_600x900.jpg",
+    "status": "В процесі",
+    "rating": 0
+  },
+  {
+    "id": "steam_848450",
+    "title": "Subnautica: Below Zero",
+    "type": "game",
+    "collection": "Subnautika",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/848450/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_860510",
+    "title": "Little Nightmares II",
+    "type": "game",
+    "collection": "Little Nightmares",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/860510/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_883710",
+    "title": "Resident Evil 2",
+    "type": "game",
+    "collection": "Resident Evil",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_898450",
+    "title": "UBERMOSH:SANTICIDE",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/898450/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_928840",
+    "title": "Cybarian: The Time Travelling Warrior",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/928840/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_939850",
+    "title": "The Dark Pictures Anthology: Man of Medan",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/939850/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_952060",
+    "title": "Resident Evil 3",
+    "type": "game",
+    "collection": "Resident Evil",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/952060/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_952070",
+    "title": "RESIDENT EVIL RESISTANCE",
+    "type": "game",
+    "collection": "Resident Evil",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/952070/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_956030",
+    "title": "Creaks",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/956030/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_960910",
+    "title": "Heavy Rain",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960910/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_960990",
+    "title": "Beyond: Two Souls",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960990/library_600x900.jpg",
+    "status": "",
+    "rating": 8
+  },
+  {
+    "id": "steam_990080",
+    "title": "Hogwarts Legacy",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/library_600x900.jpg",
+    "status": "В процесі",
+    "rating": 0
+  },
+  {
+    "id": "steam_1029980",
+    "title": "UBERMOSH Vol.7",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1029980/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_1049410",
+    "title": "Superliminal",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049410/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_1086940",
+    "title": "Baldur's Gate 3",
+    "type": "game",
+    "collection": "Baldurs Gate",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "steam_1091500",
+    "title": "Cyberpunk 2077",
+    "type": "game",
+    "collection": "",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "steam_1113560",
+    "title": "NieR Replicant ver.1.22474487139...",
+    "type": "game",
+    "collection": "NieR",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113560/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "steam_1139900",
+    "title": "Ghostrunner",
+    "type": "game",
+    "collection": "Ghostrunner",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1139900/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "steam_1174180",
+    "title": "Red Dead Redemption 2",
+    "type": "game",
+    "collection": "",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_1180660",
+    "title": "Tell Me Why",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1180660/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_1181000",
+    "title": "UBERMOSH:OMEGA",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181000/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_1194630",
+    "title": "The Dark Pictures Anthology: Little Hope",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1194630/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_1222140",
+    "title": "Detroit: Become Human",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_1222700",
+    "title": "A Way Out",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222700/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_1225570",
+    "title": "Unravel Two",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1225570/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_1233570",
+    "title": "Mirror's Edge™ Catalyst",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1233570/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_1236990",
+    "title": "Boris and the Dark Survival",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1236990/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "steam_1245430",
+    "title": "Golden Light",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245430/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_1245620",
+    "title": "ELDEN RING",
+    "type": "game",
+    "collection": "Souls Like",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "steam_1259420",
+    "title": "Days Gone",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_1262580",
+    "title": "Need for Speed™ Payback",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1262580/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_1281590",
+    "title": "The Dark Pictures Anthology: House of Ashes",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1281590/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_1349030",
+    "title": "Innocent Girl",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1349030/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_1349040",
+    "title": "Furry Love 2",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1349040/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_1361320",
+    "title": "The Room 4: Old Sins",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361320/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_1366800",
+    "title": "Crosshair X",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366800/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_1422450",
+    "title": "Deadlock",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_1426210",
+    "title": "It Takes Two",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_1449560",
+    "title": "Metro Exodus Enhanced Edition",
+    "type": "game",
+    "collection": "Metro",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449560/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "steam_1507190",
+    "title": "Machinika Museum",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1507190/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_1537710",
+    "title": "The Dark Pictures Anthology: Little Hope - Friend's Pass",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1537710/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_1566060",
+    "title": "Miss Furry",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1566060/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_1567020",
+    "title": "The Dark Pictures Anthology: The Devil in Me",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1567020/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_1577120",
+    "title": "The Quarry",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1577120/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_1593500",
+    "title": "God of War",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_1775270",
+    "title": "The Dark Pictures Anthology: House of Ashes - Friend's Pass",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1775270/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_1836120",
+    "title": "QUICKERFLAK",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1836120/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_1861970",
+    "title": "Mister Furry",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1861970/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_2050650",
+    "title": "Resident Evil 4",
+    "type": "game",
+    "collection": "Resident Evil",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_2124490",
+    "title": "SILENT HILL 2",
+    "type": "game",
+    "collection": "Silent Hill",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_2149010",
+    "title": "Little Nightmares Enhanced Edition",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2149010/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_2285890",
+    "title": "The Dark Pictures Anthology: The Devil in Me - Friend's Pass",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2285890/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_2427410",
+    "title": "S.T.A.L.K.E.R.: Shadow of Chornobyl - Enhanced Edition",
+    "type": "game",
+    "collection": "S.T.A.L.K.E.R.",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2427410/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_2427420",
+    "title": "S.T.A.L.K.E.R.: Clear Sky - Enhanced Edition",
+    "type": "game",
+    "collection": "S.T.A.L.K.E.R.",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2427420/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_2427430",
+    "title": "S.T.A.L.K.E.R.: Call of Prypiat - Enhanced Edition",
+    "type": "game",
+    "collection": "S.T.A.L.K.E.R.",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2427430/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_2828500",
+    "title": "The Jackbox Megapicker",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828500/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_3062930",
+    "title": "Unplagued",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3062930/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_3081410",
+    "title": "Battlefield™ 6 Open Beta",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3081410/library_600x900.jpg",
+    "status": "",
+    "rating": 0
+  },
+  {
+    "id": "steam_3144950",
+    "title": "Pet Lands",
+    "type": "game",
+    "collection": "Steam Library",
+    "comment": "Імпортовано зі Steam",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3144950/library_600x900.jpg",
+    "status": "Кинуто",
+    "rating": 0
+  },
+  {
+    "id": "1775691948400",
+    "title": "DARK SOULS™: REMASTERED",
+    "type": "game",
+    "collection": "Souls Like",
+    "comment": "",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "1775691948400",
+    "title": "DARK SOULS™: REMASTERED",
+    "type": "game",
+    "collection": "Souls Like",
+    "comment": "",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/library_600x900.jpg",
+    "status": "В планах",
+    "rating": 0
+  },
+  {
+    "id": "1775691948400",
+    "title": "DARK SOULS™ II",
+    "type": "game",
+    "collection": "Souls Like",
+    "comment": "",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236430/library_600x900.jpg",
+    "status": "В планах",
+    "rating": 0
+  },
+  {
+    "id": "1775692862224",
+    "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+    "type": "game",
+    "collection": "S.T.A.L.K.E.R.",
+    "comment": "",
+    "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/library_600x900.jpg",
+    "status": "Пройдено",
+    "rating": 0
+  },
+  {
+    "id": "1775694413633251800",
+    "title": "Я, «Побєда» і Берлін",
+    "type": "movie",
+    "collection": "",
+    "comment": "",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/g9q1JQhekzb6zAQ8izvlcDy4Q5t.jpg",
+    "status": "В планах",
+    "rating": 0
+  },
+  {
+    "id": "1775694429816717700",
+    "title": "Надприродне",
+    "type": "series",
+    "collection": "",
+    "comment": "",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/jniHCQwrmjjV5Jx4OgyGehHVysN.jpg",
+    "status": "В планах",
+    "rating": 0
+  },
+  {
+    "id": "1775694444549108800",
+    "title": "Монолог травниці",
+    "type": "anime",
+    "collection": "",
+    "comment": "",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/k1pKBMvSS6g5PPWDHFyzk6jlzKv.jpg",
+    "status": "В планах",
+    "rating": 0
+  },
+  {
+    "id": "1775694491754698600",
+    "title": "Першому гравцю приготуватися",
+    "type": "movie",
+    "collection": "",
+    "comment": "",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/vb9TgeWJzK3KUBYpX6jTrC1F4hs.jpg",
+    "status": "Переглянуто",
+    "rating": 0
+  },
+  {
+    "id": "1775694513582720300",
+    "title": "Венздей",
+    "type": "series",
+    "collection": "",
+    "comment": "",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/fxdmavV2ojr73fXRHtBytWHit3g.jpg",
+    "status": "Переглянуто",
+    "rating": 0
+  },
+  {
+    "id": "1775696192698777000_152838",
+    "title": "Аватар",
+    "type": "movie",
+    "collection": "Аватар",
+    "comment": "",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/uaRusyPlXRD4w3XPbfDDbO4jXST.jpg",
+    "status": "Переглянуто",
+    "rating": 10
+  },
+  {
+    "id": "1775696192698777000_446187",
+    "title": "Аватар: Вогонь і Попіл",
+    "type": "movie",
+    "collection": "Аватар",
+    "comment": "",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/w23g9sNNDxhzjUYWTZZYqa4cNiJ.jpg",
+    "status": "В планах",
+    "rating": 0
+  },
+  {
+    "id": "1775696192700238400_805293",
+    "title": "Аватар:  Шлях води",
+    "type": "movie",
+    "collection": "Аватар",
+    "comment": "",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/98wN9Pc1paxu8V5iBzg9Ap8ghkQ.jpg",
+    "status": "Переглянуто",
+    "rating": 10
+  },
+  {
+    "id": "1775696287485569100_473284",
+    "title": "Пірати Карибського моря: Скриня мерця",
+    "type": "movie",
+    "collection": "Пірати карибського моря",
+    "comment": "",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ao3IWj9B0D65ABnNmZK8ahHQVuw.jpg",
+    "status": "Переглянуто",
+    "rating": 0
+  },
+  {
+    "id": "1775696287485569100_249965",
+    "title": "Пірати Карибського моря: Казки Кодексу: Заручені",
+    "type": "movie",
+    "collection": "Пірати карибського моря",
+    "comment": "",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/AtzU0O3nn6lXlaDV6c8qmXL84Px.jpg",
+    "status": "В планах",
+    "rating": 0
+  },
+  {
+    "id": "1775696287485569100_858711",
+    "title": "Пірати Карибського моря: Прокляття Чорної перлини",
+    "type": "movie",
+    "collection": "Пірати карибського моря",
+    "comment": "",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/x6mj1ceKTf8J6ryhXxSWwinS1Np.jpg",
+    "status": "Переглянуто",
+    "rating": 0
+  },
+  {
+    "id": "1775696287485569100_944756",
+    "title": "Пірати Карибського моря: На дивних берегах",
+    "type": "movie",
+    "collection": "Пірати карибського моря",
+    "comment": "",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7zcFAzi0RGpgZ4YlYxX6BicVZI8.jpg",
+    "status": "В планах",
+    "rating": 0
+  },
+  {
+    "id": "1775696287485569100_861961",
+    "title": "Пірати Карибського моря: Помста Салазара",
+    "type": "movie",
+    "collection": "Пірати карибського моря",
+    "comment": "",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/1HF0YKHMx9CNpB1862DWXqlgqzc.jpg",
+    "status": "В планах",
+    "rating": 0
+  },
+  {
+    "id": "1775696287485569100_107784",
+    "title": "Пірати Карибського моря: На краю світу",
+    "type": "movie",
+    "collection": "Пірати карибського моря",
+    "comment": "",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/r7uCQ11u9r88Rp4Rvt1AlGu05Lo.jpg",
+    "status": "Переглянуто",
+    "rating": 0
+  },
+  {
+    "id": "1775740067314938900_958789",
+    "title": "Бійцівський клуб",
+    "type": "movie",
+    "collection": "",
+    "comment": "",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/xc3hQ3usYhhV6KWvmrtqwIuFqC3.jpg",
+    "status": "В планах",
+    "rating": 0
+  },
+  {
+    "id": "1775740517459550000_569769",
+    "title": "Найкраще подавати холодною",
+    "type": "book",
+    "collection": "Перший закон",
+    "comment": "",
+    "posterUrl": "https://books.google.com/books/content?id=2jwCEQAAQBAJ\u0026printsec=frontcover\u0026img=1\u0026zoom=1\u0026edge=curl\u0026source=gbs_api\u0026fife=w600-h900",
+    "status": "Прочитано",
+    "rating": 0
+  },
+  {
+    "id": "1775740517459550000_457008",
+    "title": "На лезі клинка",
+    "type": "book",
+    "collection": "Перший закон",
+    "comment": "",
+    "posterUrl": "https://books.google.com/books/content?id=_NnYEAAAQBAJ\u0026printsec=frontcover\u0026img=1\u0026zoom=1\u0026edge=curl\u0026source=gbs_api\u0026fife=w600-h900",
+    "status": "Прочитано",
+    "rating": 0
+  },
+  {
+    "id": "1775740517459550000_885318",
+    "title": "Герої",
+    "type": "book",
+    "collection": "Перший закон",
+    "comment": "",
+    "posterUrl": "https://books.google.com/books/content?id=ezYYEQAAQBAJ\u0026printsec=frontcover\u0026img=1\u0026zoom=1\u0026edge=curl\u0026source=gbs_api\u0026fife=w600-h900",
+    "status": "Читаю",
+    "rating": 0
+  },
+  {
+    "id": "1775740517459550000_236283",
+    "title": "Багряна країна",
+    "type": "book",
+    "collection": "Перший закон",
+    "comment": "",
+    "posterUrl": "https://books.google.com/books/content?id=xY1kEQAAQBAJ\u0026printsec=frontcover\u0026img=1\u0026zoom=1\u0026edge=curl\u0026source=gbs_api\u0026fife=w600-h900",
+    "status": "В планах",
+    "rating": 0
+  },
+  {
+    "id": "1775740517459550000_193979",
+    "title": "Останній аргумент королів. Книга 3",
+    "type": "book",
+    "collection": "Перший закон",
+    "comment": "",
+    "posterUrl": "https://books.google.com/books/content?id=V7iVEAAAQBAJ\u0026printsec=frontcover\u0026img=1\u0026zoom=1\u0026edge=curl\u0026source=gbs_api\u0026fife=w600-h900",
+    "status": "Прочитано",
+    "rating": 0
+  },
+  {
+    "id": "1775740563839209200_46249",
+    "title": "Раніше ніж їх повісять : роман",
+    "type": "book",
+    "collection": "Перший закон",
+    "comment": "",
+    "posterUrl": "",
+    "status": "В планах",
+    "rating": 0
+  }
+]

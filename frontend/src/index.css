@@ -20,12 +20,164 @@ body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-
 .section { padding: 40px 0; }
 .section-title { margin-bottom: 30px; font-size: 28px; border-bottom: 2px solid #e50914; display: inline-block; padding-bottom: 5px; }
 
-/* СІТКА ПОСТЕРІВ */
-.grid-layout { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px; }
-.poster-card { position: relative; border-radius: 8px; overflow: hidden; aspect-ratio: 2 / 3; cursor: pointer; box-shadow: 0 4px 10px rgba(0,0,0,0.5); transition: transform 0.3s ease, box-shadow 0.3s ease; }
-.poster-card:hover { transform: scale(1.05); box-shadow: 0 8px 20px rgba(0,0,0,0.8); z-index: 10; }
-.poster-card img { width: 100%; height: 100%; object-fit: cover; }
-.poster-overlay { position: absolute; bottom: 0; left: 0; right: 0; height: 100%; background: linear-gradient(to top, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.6) 50%, transparent 100%); padding: 15px; display: flex; flex-direction: column; justify-content: flex-end; opacity: 0; transition: opacity 0.3s ease; }
+/* ========================================= */
+/* НОВА СІТКА ТА КАРТКИ (Етап 1)             */
+/* ========================================= */
+.grid-layout { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); 
+    gap: 20px; 
+    align-items: start; /* Щоб картки різної висоти не розтягувались */
+}
+
+.poster-card { 
+    position: relative; 
+    border-radius: 8px; 
+    overflow: hidden; 
+    cursor: pointer; 
+    background-color: #1a1a1a;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5); 
+    transition: transform 0.2s ease, box-shadow 0.2s ease; 
+    display: flex;
+    flex-direction: column;
+    min-height: 250px;
+}
+
+.poster-card:hover { 
+    transform: scale(1.05); 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.8); 
+    z-index: 10; 
+}
+
+.poster-card img { 
+    width: 100%; 
+    height: auto; /* Адаптивна висота для різних постерів */
+    display: block;
+    background-color: #000; 
+    object-fit: cover;
+}
+
+/* --- Нові бейджі та меню --- */
+.status-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: bold;
+    z-index: 10;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+    backdrop-filter: blur(4px);
+    color: white;
+    text-transform: uppercase;
+}
+
+.status-planned   { background: rgba(120, 120, 120, 0.9); } /* Сірий - В планах */
+.status-process   { background: rgba(229, 9, 20, 0.9); }    /* Червоний - В процесі */
+.status-completed { background: rgba(46, 125, 50, 0.9); }   /* Зелений - Пройдено */
+.status-dropped   { background: rgba(183, 28, 28, 0.9); }   /* Темно-червоний - Кинуто */
+
+.folder-badge {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background: rgba(30, 30, 30, 0.9);
+    border: 1px solid #555;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    z-index: 10;
+}
+
+.menu-dots {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: rgba(0,0,0,0.6);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    font-size: 18px;
+    cursor: pointer;
+    z-index: 20;
+    opacity: 0; /* Ховаємо, поки не наведемо мишку */
+    transition: opacity 0.2s, background 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.poster-card:hover .menu-dots {
+    opacity: 1; /* Показуємо при наведенні */
+}
+
+.menu-dots:hover {
+    background: rgba(229, 9, 20, 0.9);
+}
+
+/* Контекстне меню на 3 крапки */
+/* Контекстне меню на 3 крапки */
+.context-menu {
+    position: absolute;
+    top: 45px;
+    right: 10px;
+    background: #2a2a2a;
+    border: 1px solid #444;
+    border-radius: 8px;
+    padding: 10px;
+    z-index: 100;
+    min-width: 180px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.8);
+    display: flex;
+    flex-direction: column;
+    
+    /* ДОДАЙ ЦІ РЯДКИ: */
+    max-height: 250px; 
+    overflow-y: auto;  
+}
+
+/* Красивий скролбар спеціально для цього меню */
+.context-menu::-webkit-scrollbar {
+    width: 6px;
+}
+.context-menu::-webkit-scrollbar-thumb {
+    background: #666;
+    border-radius: 4px;
+}
+.context-menu::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.menu-btn {
+    background: none;
+    border: none;
+    color: white;
+    text-align: left;
+    padding: 8px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: background 0.2s;
+    width: 100%;
+}
+
+.menu-btn:hover {
+    background: #3a3a3a;
+}
+
+/* Старий оверлей (робимо "прозорим" для кліків) */
+.poster-overlay { 
+    position: absolute; bottom: 0; left: 0; right: 0; height: 100%; 
+    background: linear-gradient(to top, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.6) 50%, transparent 100%); 
+    padding: 15px; display: flex; flex-direction: column; justify-content: flex-end; 
+    opacity: 0; transition: opacity 0.3s ease; 
+    pointer-events: none; /* Щоб клік проходив крізь нього на картку */
+}
 .poster-card:hover .poster-overlay { opacity: 1; }
 .poster-title { font-size: 18px; margin-bottom: 5px; font-weight: bold; }
 .poster-note { font-size: 13px; color: #ccc; line-height: 1.4; margin-bottom: 10px; flex-grow: 1; overflow-y: auto;}
@@ -47,4 +199,75 @@ body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-
     .grid-layout { grid-template-columns: repeat(2, 1fr); gap: 10px; }
     .section-title { font-size: 24px; }
     .add-form { padding: 20px; }
+}
+
+
+/* Випадаюче меню для статусів */
+.status-dropdown {
+    position: absolute;
+    top: 35px;
+    left: 10px;
+    background: #2a2a2a;
+    border: 1px solid #444;
+    border-radius: 6px;
+    padding: 5px;
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.8);
+}
+
+.status-badge {
+    cursor: pointer; /* Щоб курсор ставав "рукою" при наведенні */
+    transition: transform 0.1s;
+}
+.status-badge:hover {
+    transform: scale(1.05);
+}
+
+/* --- IMDB РЕЙТИНГ --- */
+.rating-badge {
+    background: rgba(0, 0, 0, 0.8);
+    color: #ffd700;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    display: inline-block;
+    border: 1px solid #444;
+    transition: background 0.2s, transform 0.1s;
+    margin-bottom: 8px;
+}
+.rating-badge:hover {
+    background: #222;
+    transform: scale(1.05);
+}
+.rating-dropdown {
+    position: absolute;
+    bottom: 40px;
+    left: 10px;
+    background: #2a2a2a;
+    border: 1px solid #444;
+    border-radius: 6px;
+    padding: 10px;
+    z-index: 100;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 5px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.9);
+}
+.rating-btn {
+    background: #333;
+    border: 1px solid #555;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+.rating-btn:hover {
+    background: #ffd700;
+    color: black;
 }

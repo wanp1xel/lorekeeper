@@ -2,50 +2,73 @@ import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import axios from 'axios';
 
-function AddMedia({ onAdd }) {
-    const [formData, setFormData] = useState({ title: '', type: 'game', collection: '', comment: '', posterUrl: '' });
-    const [searchResults, setSearchResults] = useState([]);
-    const [isSearching, setIsSearching] = useState(false);
-    const [isSubmitting, setIsSubmitting] = useState(false);
-    
+// ДОДАНО: refreshData в пропси
+function AddMedia({ onAdd, mediaItems, refreshData }) {
     const navigate = useNavigate();
 
-    const handleChange = (e) => {
+    const [searchQuery, setSearchQuery] = useState('');
+    const [formData, setFormData] = useState({ type: 'game', collection: '', comment: '' });
+    
+    const [searchResults, setSearchResults] = useState([]);
+    const [selectedItems, setSelectedItems] = useState([]); 
+    
+    const [isSearching, setIsSearching] = useState(false);
+    const [isSubmitting, setIsSubmitting] = useState(false);
+    const [steamId, setSteamId] = useState('');
+    const [isImporting, setIsImporting] = useState(false);
+
+    const existingCollections = [...new Set(mediaItems.map(item => item.collection).filter(Boolean))];
+
+    const handleFormChange = (e) => {
         setFormData({ ...formData, [e.target.name]: e.target.value });
-        // Очищаємо результати пошуку, якщо користувач змінив категорію
-        if (e.target.name === 'type') setSearchResults([]);
+        if (e.target.name === 'type') {
+            setSearchResults([]);
+            setSelectedItems([]); 
+        }
     };
 
-    // Універсальний пошук (Стім або TMDB)
+    // --- ЛОГІКА ПОШУКУ ---
     const searchAPI = async () => {
-        if (!formData.title) return;
+        if (!searchQuery.trim()) return;
         setIsSearching(true);
         try {
-            if (formData.type === 'movie') {
-                const res = await axios.get(`http://localhost:8080/api/search/tmdb?q=${formData.title}`);
-                // Приводимо дані TMDB до універсального вигляду
+            if (['movie', 'series', 'anime', 'cartoon'].includes(formData.type)) {
+                const res = await axios.get(`http://localhost:8080/api/search/tmdb?q=${searchQuery}`);
                 const mapped = (res.data.results || []).map(item => ({
-                    id: item.id,
-                    title: item.title || item.name,
-                    date: item.release_date || item.first_air_date,
-                    // Постер для списку
-                    thumb: item.poster_path ? `https://image.tmdb.org/t/p/w92${item.poster_path}` : '',
-                    // Великий постер для бази даних
+                    id: item.id.toString(), 
+                    title: item.title || item.name, 
+                    date: item.release_date || item.first_air_date || 'Невідомо',
+                    thumb: item.poster_path ? `https://image.tmdb.org/t/p/w500${item.poster_path}` : '',
                     posterUrl: item.poster_path ? `https://image.tmdb.org/t/p/w500${item.poster_path}` : ''
                 }));
                 setSearchResults(mapped);
             } 
             else if (formData.type === 'game') {
-                const res = await axios.get(`http://localhost:8080/api/search/steam?q=${formData.title}`);
-                // Приводимо дані Steam до універсального вигляду
+                const res = await axios.get(`http://localhost:8080/api/search/steam?q=${searchQuery}`);
                 const mapped = (res.data.items || []).map(item => ({
-                    id: item.id,
-                    title: item.name,
-                    date: 'Гра (Steam)',
-                    thumb: item.tiny_image,
-                    // Формуємо посилання на гарний вертикальний постер бібліотеки Steam
+                    id: item.id.toString(), 
+                    title: item.name, 
+                    date: 'Гра (Steam)', 
+                    thumb: `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${item.id}/library_600x900.jpg`,
                     posterUrl: `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${item.id}/library_600x900.jpg`
                 }));
+                setSearchResults(mapped);
+            }
+            else if (formData.type === 'book') {
+                const res = await axios.get(`http://localhost:8080/api/search/books?q=${searchQuery}`);
+                const mapped = (res.data.items || []).map(item => {
+                    const info = item.volumeInfo;
+                    let image = info.imageLinks?.thumbnail || info.imageLinks?.smallThumbnail || '';
+                    if (image.startsWith('http://')) image = image.replace('http://', 'https://');
+                    if (image) image += "&fife=w600-h900";
+                    return {
+                        id: item.id,
+                        title: info.title,
+                        date: `${info.authors ? info.authors.join(', ') : 'Автор невідомий'} (${info.publishedDate?.split('-')[0] || '?'})`,
+                        thumb: image,
+                        posterUrl: image
+                    };
+                });
                 setSearchResults(mapped);
             }
         } catch (error) {
@@ -55,91 +78,212 @@ function AddMedia({ onAdd }) {
         }
     };
 
-    const handleSelectResult = (item) => {
-        setFormData({
-            ...formData,
-            title: item.title,
-            posterUrl: item.posterUrl
-        });
-        setSearchResults([]); // Ховаємо список після вибору
+    const toggleSelection = (item) => {
+        const isSelected = selectedItems.find(i => i.id === item.id);
+        if (isSelected) {
+            setSelectedItems(selectedItems.filter(i => i.id !== item.id));
+        } else {
+            setSelectedItems([...selectedItems, item]);
+        }
     };
 
+    // --- МАСОВЕ ЗБЕРЕЖЕННЯ ---
     const handleSubmit = async (e) => {
         e.preventDefault();
-        if (formData.title.trim() === '' || formData.comment.trim() === '') return;
+        if (selectedItems.length === 0) {
+            alert("Виберіть хоча б один тайтл з результатів пошуку!");
+            return;
+        }
 
         setIsSubmitting(true);
         try {
-            const response = await axios.post('http://localhost:8080/api/media', formData);
-            onAdd(response.data);
+            const promises = selectedItems.map(item => {
+                const newItemData = {
+                    title: item.title,
+                    type: formData.type,
+                    collection: formData.collection.trim(),
+                    comment: formData.comment.trim(),
+                    posterUrl: item.posterUrl,
+                    status: 'В планах' 
+                };
+                return axios.post('http://localhost:8080/api/media', newItemData);
+            });
+
+            // Чекаємо, поки всі збережуться в Go
+            await Promise.all(promises);
+            
+            // СИНХРОНІЗАЦІЯ: Примусово тягнемо всі дані з бекенду
+            if (refreshData) {
+                await refreshData();
+            }
+            
             navigate('/'); 
         } catch (error) {
-            alert('Помилка при збереженні в архів.');
+            alert('Деякі записи могли не зберегтися. Можливо, вони вже є в базі.');
+            console.error(error);
         } finally {
             setIsSubmitting(false);
         }
     };
 
+    // --- АВТО-ІМПОРТ STEAM ---
+    const handleSteamImport = async () => {
+        if (steamId.trim() === '') { alert('Введіть ваш SteamID64'); return; }
+        setIsImporting(true);
+        try {
+            await axios.post('http://localhost:8080/api/import/steam', { steamId: steamId });
+            
+            // СИНХРОНІЗАЦІЯ: Примусово оновлюємо базу після імпорту
+            if (refreshData) {
+                await refreshData();
+            }
+            
+            alert(`Бібліотеку Steam успішно оновлено!`);
+            navigate('/');
+        } catch (error) {
+            alert('Помилка імпорту.');
+        } finally {
+            setIsImporting(false);
+        }
+    };
+
     return (
-        <section className="section form-section">
-            <h2 className="section-title">Поповнити сховище</h2>
-            <form onSubmit={handleSubmit} className="add-form">
-                
+        <section className="section form-section" style={{ maxWidth: '800px' }}>
+            
+            <div style={{ background: '#1F4E79', padding: '20px', borderRadius: '8px', marginBottom: '40px', border: '1px solid #2a6496' }}>
+                <h2 style={{ fontSize: '20px', margin: '0 0 10px', color: '#fff' }}>🎮 Авто-імпорт зі Steam</h2>
+                <div style={{ display: 'flex', gap: '10px' }}>
+                    <input type="text" value={steamId} onChange={(e) => setSteamId(e.target.value)} placeholder="SteamID64" style={{ flex: 1, padding: '10px', borderRadius: '4px', border: 'none' }} />
+                    <button type="button" onClick={handleSteamImport} disabled={isImporting} className="btn-primary" style={{ background: 'white', color: '#1F4E79' }}>
+                        {isImporting ? 'Імпортуємо...' : 'Завантажити бібліотеку'}
+                    </button>
+                </div>
+            </div>
+
+            <h2 className="section-title">Додати нові записи</h2>
+            
+            <div className="add-form" style={{ marginBottom: '20px' }}>
                 <div className="form-group">
-                    <label htmlFor="type">Категорія (Оберіть перед пошуком)</label>
-                    <select id="type" name="type" value={formData.type} onChange={handleChange}>
-                        <option value="game">Гра (База Steam)</option>
-                        <option value="movie">Фільм / Серіал (База TMDB)</option>
+                    <label>Категорія контенту</label>
+                    <select name="type" value={formData.type} onChange={handleFormChange}>
+                        <option value="game">🎮 Гра</option>
+                        <option value="movie">🎬 Фільм</option>
+                        <option value="series">📺 Серіал</option>
+                        <option value="anime">⛩️ Аніме</option>
+                        <option value="cartoon">🧸 Мультфільм</option>
+                        <option value="book">📚 Книга</option>
                     </select>
                 </div>
 
                 <div className="form-group">
-                    <label htmlFor="title">Пошук за назвою *</label>
+                    <label>Знайти тайтли</label>
                     <div style={{ display: 'flex', gap: '10px' }}>
-                        <input type="text" id="title" name="title" value={formData.title} onChange={handleChange} required placeholder="Введіть назву..." />
+                        <input 
+                            type="text" 
+                            value={searchQuery} 
+                            onChange={(e) => setSearchQuery(e.target.value)} 
+                            placeholder="Введіть назву..." 
+                            onKeyDown={(e) => e.key === 'Enter' && searchAPI()}
+                        />
                         <button type="button" className="btn-primary" onClick={searchAPI} disabled={isSearching}>
-                            {isSearching ? '...' : 'Знайти'}
+                            {isSearching ? 'Шукаю...' : 'Знайти'}
                         </button>
                     </div>
                 </div>
 
-                {/* Універсальний блок результатів пошуку */}
+                {/* РЕЗУЛЬТАТИ ПОШУКУ (Покращений дизайн) */}
                 {searchResults.length > 0 && (
-                    <div style={{ background: '#222', padding: '10px', borderRadius: '4px', marginBottom: '20px', maxHeight: '300px', overflowY: 'auto' }}>
-                        {searchResults.map(item => (
-                            <div 
-                                key={item.id} 
-                                onClick={() => handleSelectResult(item)}
-                                style={{ display: 'flex', gap: '15px', padding: '10px', borderBottom: '1px solid #444', cursor: 'pointer', alignItems: 'center' }}
-                            >
-                                {item.thumb ? (
-                                    <img src={item.thumb} alt="poster" style={{width: '60px', borderRadius: '4px'}} />
-                                ) : (
-                                    <div style={{width: '60px', height: '40px', background: '#444', borderRadius: '4px'}}></div>
-                                )}
-                                <div>
-                                    <strong style={{display: 'block'}}>{item.title}</strong>
-                                    <small style={{color: '#aaa'}}>{item.date}</small>
+                    <div style={{ background: '#222', padding: '15px', borderRadius: '8px', maxHeight: '450px', overflowY: 'auto', display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(160px, 1fr))', gap: '15px' }}>
+                        {searchResults.map(item => {
+                            const isSelected = selectedItems.find(i => i.id === item.id);
+                            return (
+                                <div 
+                                    key={item.id} 
+                                    onClick={() => toggleSelection(item)}
+                                    style={{ 
+                                        position: 'relative',
+                                        background: '#111', 
+                                        borderRadius: '8px', 
+                                        cursor: 'pointer', 
+                                        border: isSelected ? '3px solid #e50914' : '3px solid transparent',
+                                        transition: 'border 0.2s',
+                                        overflow: 'hidden'
+                                    }}
+                                >
+                                    {isSelected && (
+                                        <div style={{ position: 'absolute', top: '5px', right: '5px', background: '#e50914', color: 'white', borderRadius: '50%', width: '24px', height: '24px', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 'bold', zIndex: 10 }}>✓</div>
+                                    )}
+                                    
+                                    {/* ВИСОТА КАРТИНКИ ТЕПЕР 220px */}
+                                    <div style={{ height: '220px', overflow: 'hidden' }}>
+                                        {item.thumb ? (
+                                            <img src={item.thumb} alt="poster" style={{ width: '100%', height: '100%', objectFit: 'cover', opacity: isSelected ? 1 : 0.7 }} />
+                                        ) : (
+                                            <div style={{ width: '100%', height: '100%', background: '#333', display: 'flex', alignItems: 'center', justifyContent: 'center', textAlign: 'center', fontSize: '12px' }}>Немає фото</div>
+                                        )}
+                                    </div>
+                                    
+                                    {/* ТЕКСТ З ПЕРЕНОСОМ НА 2 РЯДКИ */}
+                                    <div style={{ padding: '10px' }}>
+                                        <strong style={{ 
+                                            display: '-webkit-box', 
+                                            WebkitLineClamp: 2, 
+                                            WebkitBoxOrient: 'vertical', 
+                                            overflow: 'hidden', 
+                                            textOverflow: 'ellipsis',
+                                            fontSize: '13px',
+                                            lineHeight: '1.3',
+                                            marginBottom: '4px'
+                                        }}>
+                                            {item.title}
+                                        </strong>
+                                        <small style={{ color: '#aaa', display: 'block' }}>{item.date}</small>
+                                    </div>
                                 </div>
-                            </div>
-                        ))}
+                            )
+                        })}
                     </div>
                 )}
-                
-                <div className="form-group">
-                    <label htmlFor="collection">Серія / Франшиза (необов'язково)</label>
-                    <input type="text" id="collection" name="collection" value={formData.collection} onChange={handleChange} placeholder="Наприклад: Cyberpunk, Avengers..." />
-                </div>
+            </div>
 
-                <div className="form-group">
-                    <label htmlFor="comment">Нотатки Хранителя *</label>
-                    <textarea id="comment" name="comment" rows="4" value={formData.comment} onChange={handleChange} required placeholder="Ваші враження..."></textarea>
-                </div>
-                
-                <button type="submit" className="btn-primary btn-block" disabled={isSubmitting}>
-                    Зберегти запис
-                </button>
-            </form>
+            {selectedItems.length > 0 && (
+                <form onSubmit={handleSubmit} className="add-form" style={{ border: '2px solid #e50914' }}>
+                    <h3 style={{ margin: '0 0 20px', color: '#e50914' }}>Вибрано {selectedItems.length} записів</h3>
+                    
+                    <div className="form-group">
+                        <label htmlFor="collection">Додати їх у Папку / Франшизу (необов'язково)</label>
+                        <input 
+                            type="text" 
+                            id="collection"
+                            name="collection" 
+                            list="collections-list" 
+                            value={formData.collection} 
+                            onChange={handleFormChange} 
+                            autoComplete="off"
+                            placeholder="Наприклад: Marvel Cinematic Universe"
+                        />
+                        <datalist id="collections-list">
+                            {existingCollections.map(col => <option key={col} value={col} />)}
+                        </datalist>
+                    </div>
+
+                    <div className="form-group">
+                        <label htmlFor="comment">Спільні нотатки (необов'язково)</label>
+                        <textarea 
+                            id="comment" 
+                            name="comment" 
+                            rows="2" 
+                            value={formData.comment} 
+                            onChange={handleFormChange}
+                            placeholder="Можна залишити порожнім..."
+                        ></textarea>
+                    </div>
+                    
+                    <button type="submit" className="btn-primary btn-block" style={{ fontSize: '18px', padding: '15px' }} disabled={isSubmitting}>
+                        {isSubmitting ? 'Зберігаємо...' : `💾 Зберегти (${selectedItems.length}) в архів`}
+                    </button>
+                </form>
+            )}
         </section>
     );
 }
